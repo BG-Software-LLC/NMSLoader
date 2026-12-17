@@ -79,7 +79,7 @@ public class NMSHandlersFactory {
                     new NMSVersionRequirement(4790, "v26_1"),
                     new NMSVersionRequirement(4903, "v26_2"),
                     new NMSVersionRequirement(5023, "v26_3"),
-                    new NMSVersionRequirement(5136, "v26_4")
+                    new NMSVersionRequirement(5141, "v26_4")
             );
 
             for (NMSVersionRequirement versionData : versions) {
